@@ -268,3 +268,7 @@ th.gh { cursor: default; }
 }
 @media print { .top, .bar, .capmap, .ectl, .editbar { display: none !important; } body { background: #fff; } }
 html[data-theme=dark] a.trackcard, a.trackcard dd { color: var(--ink); }
+
+/* inside the CoE control centre (ace/?embed=1): the control centre already shows the brand and sign-in */
+.embed .brand { display: none; }
+.embed .tracks { margin-left: 0; }
