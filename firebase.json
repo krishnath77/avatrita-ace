@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "target": "ace-dev",
     "public": ".",
     "ignore": ["firebase.json", "README.md", "**/.*"],
     "headers": [{ "source": "**/*.@(js|css)", "headers": [{ "key": "Cache-Control", "value": "no-cache" }] }]

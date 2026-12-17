@@ -1,0 +1,8 @@
+{
+  "projects": { "default": "coe-centre-of-excellence" },
+  "targets": {
+    "coe-centre-of-excellence": {
+      "hosting": { "ace-dev": ["avatrita-ace-dev"] }
+    }
+  }
+}
