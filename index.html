@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AvaTrita ACE</title>
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+<script>
+(function(){try{var t=localStorage.getItem('ace-theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}})();
+</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/" aria-label="AvaTrita ACE home">
+    <img src="avatrita-logo.png" alt="AvaTrita Heal Smart logo">
+    <span><b>AvaTrita ACE</b><small>Centre of Excellence</small></span>
+  </a>
+  <nav class="tracks" id="trackTabs" aria-label="Tracks"></nav>
+  <div class="tools">
+    <button class="icon" id="undoBtn" title="Undo last change" aria-label="Undo last change">↶</button>
+    <button class="icon" id="themeBtn" title="Light or dark" aria-label="Switch light or dark mode">☾</button>
+    <button class="icon" id="menuBtn" title="More" aria-label="More options" aria-haspopup="true">⋯</button>
+    <div class="menu" id="menu" hidden>
+      <button data-act="export">Download a copy of all data</button>
+      <button data-act="import">Load data from a copy</button>
+      <button data-act="reset">Start again from the original plan</button>
+    </div>
+  </div>
+</header>
+<div class="bar" id="bar"></div>
+<div class="shell" id="shell">
+  <aside class="capmap" id="capmap" aria-label="Capability map"></aside>
+  <main id="main" tabindex="-1"></main>
+</div>
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" hidden role="dialog" aria-modal="true" aria-labelledby="drTitle"></aside>
+<div class="modal" id="modal" hidden role="alertdialog" aria-modal="true"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="fileIn" accept="application/json" hidden>
+<script src="data.js"></script>
+<script src="firebase-config.js"></script>
+<script src="store.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
